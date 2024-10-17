@@ -62,7 +62,7 @@ To visualize profiles from python applications, install `snakeviz`:
 conda install snakeviz
 ```
 
-## Running WxFactory
+# Running WxFactory
 
 ```
 # With the cubed sphere as a grid:
@@ -72,7 +72,7 @@ mpirun -n 6 ./WxFactory config/case6.ini
 ./WxFactory config/gaussian_bubble.ini
 ```
 
-## Profiling WxFactory
+# Profiling WxFactory
 
 You can generate an execution profile when running WxFactory by adding the `--profile` flag to the main command. For example:
 ```
