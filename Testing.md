@@ -55,3 +55,10 @@ In the file, there is a test case class that you can inherit your test case from
 ### gpu_test
 
 In the file, there is a test case class that you can inherit your test case from. This test case create a CPU_Device and a CUDA_Device when setting up the test. It also skip the test when no cuda device can be found.
+
+# Test contribution
+
+There are no convention yet, but here are our recommendations :
+* Each test file (file that contains tests) should start with `test_{name of the function}`
+* Each test case should start with `test_{whatever you are testing}`
+* If possible, use already created entrypoints
