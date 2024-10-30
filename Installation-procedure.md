@@ -62,6 +62,34 @@ To visualize profiles from python applications, install `snakeviz`:
 conda install snakeviz
 ```
 
+## Pip / python virtual environment
+
+Before installing anything, you need to create a python virtual environment.
+
+```
+pip install numpy scipy sympy mpi4py matplotlib netcdf4 Cython
+# On the Science network, we need to use the already-installed MPI library:
+pip install numpy scipy sympy mpi4py matplotlib netcdf4 Cython mpi=*=mpich
+```
+
+To be able to use NetCDF in parallel (for faster writing to disk) [Optional]
+
+```
+pip install netcdf4=*=mpi*
+```
+
+If you want the visualization capabilities of WxFactory:
+
+```
+pip install cartopy
+```
+
+To visualize profiles from python applications, install `snakeviz`:
+
+```
+pip install snakeviz
+```
+
 # Running WxFactory
 
 ```
