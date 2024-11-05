@@ -16,7 +16,7 @@ are given below.
 * `mpi4py` Python interface for MPI
 * `netcdf4` Python/NumPy interface to the netCDF C library (MPI version)
 * `matplotlib` A python plotting library, making publication quality plots
-* `Cython` Python library to compile Python and C code and linked them at runtime
+* `Cython` Python library to compile Python and C code and link them at runtime
 
 ### Other libraries
 
@@ -25,12 +25,12 @@ are given below.
 
 ### Optional
 
-* `cupy` Scientific tools on gpu for Python
+* `cupy`     Scientific tools on gpu for Python
 * `cartopy`  A cartographic python library with matplotlib support for visualisation
 * `tqdm`     Progress bar when generating matrices
 * `snakeviz` A tool for visualizing profiling output
 
-## Conda
+## Using Conda
 
 The necessary packages are available from the conda-forge channel, so it should
 be added to the list of default channels for easier use of the various commands
@@ -62,21 +62,20 @@ To visualize profiles from python applications, install `snakeviz`:
 conda install snakeviz
 ```
 
-## Pip / python virtual environment
+## Using Pip / python virtual environment
 
-Before installing anything, you need to create a python virtual environment.
+Before installing anything, you need to create a python virtual environment and activate it:
+```
+python -m venv [name_of_environment]
+source [name_of_environment]/bin/activate
+```
 
+Install the packages
 ```
 pip install numpy scipy sympy mpi4py matplotlib netcdf4 Cython
-# On the Science network, we need to use the already-installed MPI library:
-pip install numpy scipy sympy mpi4py matplotlib netcdf4 Cython mpi=*=mpich
 ```
+**Note**: The `mpi4py` module requires a compiler and an MPI library. They must be available in the environment before doing the install command.
 
-To be able to use NetCDF in parallel (for faster writing to disk) [Optional]
-
-```
-pip install netcdf4=*=mpi*
-```
 
 If you want the visualization capabilities of WxFactory:
 
@@ -88,6 +87,11 @@ To visualize profiles from python applications, install `snakeviz`:
 
 ```
 pip install snakeviz
+```
+
+Once the environment is completely set up, it only needs to be activated to run WxFactory in another terminal:
+```
+source [name_of_environment]/bin/activate
 ```
 
 # Running WxFactory
