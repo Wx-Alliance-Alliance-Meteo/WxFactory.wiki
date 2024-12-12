@@ -5,8 +5,7 @@
 WxFactory was built for `Python 3.11` (at least). It also requires an MPI implementation.
 
 Python packages can be installed with the package management system of your
-Linux distribution or with `pip`.  A few distribution specific instructions
-are given below.
+Linux distribution or with `pip`.
 
 ### Mandatory packages
 
