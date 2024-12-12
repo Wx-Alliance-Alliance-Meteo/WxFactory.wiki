@@ -39,9 +39,9 @@ be added to the list of default channels for easier use of the various commands
 conda config --add channels conda-forge
 conda create -n gef "python>=3.11"
 conda activate gef
-conda install numpy scipy sympy mpi4py matplotlib netcdf4 Cython
+conda install numpy scipy sympy mpi4py matplotlib netcdf4 pybind11
 # On the Science network, we need to use the already-installed MPI library:
-conda install numpy scipy sympy mpi4py matplotlib netcdf4 Cython mpi=*=mpich
+conda install numpy scipy sympy mpi4py matplotlib netcdf4 pybind11 mpi=*=mpich
 ```
 
 To be able to use NetCDF in parallel (for faster writing to disk) [Optional]
@@ -72,7 +72,7 @@ source [name_of_environment]/bin/activate
 
 Install the packages
 ```
-pip install numpy scipy sympy mpi4py matplotlib netcdf4 Cython
+pip install numpy scipy sympy mpi4py matplotlib netcdf4 pybind11
 ```
 **Note**: The `mpi4py` module requires a compiler and an MPI library. They must be available in the environment before doing the install command.
 
