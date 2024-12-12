@@ -16,7 +16,7 @@ are given below.
 * `mpi4py` Python interface for MPI
 * `netcdf4` Python/NumPy interface to the netCDF C library (MPI version)
 * `matplotlib` A python plotting library, making publication quality plots
-* `Cython` Python library to compile Python and C code and link them at runtime
+* `pybind11` Python library to compile Python, C and cuda code and link them
 
 ### Other libraries
 
